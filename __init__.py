@@ -1,1 +1,1 @@
-"""AI layer: Groq fabric analysis, silhouette renderer, optional image generators."""
+"""Streamlit user-interface pages."""
