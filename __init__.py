@@ -1,1 +1,1 @@
-"""E-commerce core: database, auth, catalog, cart/orders, storage."""
+"""AI layer: Groq fabric analysis, silhouette renderer, optional image generators."""
